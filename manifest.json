@@ -1,0 +1,19 @@
+{
+    "name": "Gates of Olympus Super Scatter Casino Game | Play & Win Big Online",
+    "short_name": "Gates of Olympus Super Scatter",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Gates of Olympus Super Scatter Casino Game \u2013 Spin for cash and style in Canada | Gates of Olympus Super Scatter Game offers fun, music, and big wins | Play now securely",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
